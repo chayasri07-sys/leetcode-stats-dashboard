@@ -1,0 +1,36 @@
+{
+  "username": "chayasri07",
+  "profileUrl": "https://leetcode.com/u/chayasri07/",
+  "realName": "chayasri07",
+  "avatar": "https://assets.leetcode.com/users/default_avatar.jpg",
+  "fetchedAt": "2026-12-10T12:29:27.963Z",
+  "solved": {
+    "all": 21,
+    "easy": 12,
+    "medium": 9,
+    "hard": 0
+  },
+  "totals": {
+    "all": 4138,
+    "easy": 979,
+    "medium": 2160,
+    "hard": 999
+  },
+  "totalSubmissions": 29,
+  "acceptedSubmissions": 23,
+  "acceptanceRate": 79.3,
+  "ranking": 4564653,
+  "contest": null,
+  "currentStreak": 4,
+  "maxStreak": 4,
+  "activeDays": 7,
+  "calendar": {
+    "2026-09-23": 3,
+    "2026-09-25": 1,
+    "2026-10-03": 1,
+    "2026-12-07": 3,
+    "2026-12-08": 8,
+    "2026-12-09": 12,
+    "2026-12-10": 1
+  }
+}

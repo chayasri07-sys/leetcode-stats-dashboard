@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="210" viewBox="0 0 830 210" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="LeetCode statistics for chayasri07">
+  <title>LeetCode statistics for chayasri07</title>
+  <rect x="0.5" y="0.5" width="829" height="209" rx="12" fill="#0d1117" stroke="#2a323c"/>
+  <text x="30" y="40" fill="#8b97a5" font-size="14">LeetCode · chayasri07</text>
+  <text x="30" y="118" fill="#2cbb5d" font-size="64" font-weight="800">21</text>
+  <text x="30" y="146" fill="#e6edf3" font-size="15">problems solved of 4,138</text>
+  <line x1="225" y1="30" x2="225" y2="180" stroke="#2a323c"/>
+  <line x1="545" y1="30" x2="545" y2="180" stroke="#2a323c"/>
+  <text x="250" y="78" fill="#e6edf3" font-size="14" font-weight="600">Easy</text>
+  <text x="520" y="78" fill="#8b97a5" font-size="13" text-anchor="end">12 / 979</text>
+  <rect x="250" y="86" width="270" height="6" rx="3" fill="#1c232c"/>
+  <rect x="250" y="86" width="4" height="6" rx="3" fill="#00b8a3"/>
+  <text x="250" y="116" fill="#e6edf3" font-size="14" font-weight="600">Medium</text>
+  <text x="520" y="116" fill="#8b97a5" font-size="13" text-anchor="end">9 / 2,160</text>
+  <rect x="250" y="124" width="270" height="6" rx="3" fill="#1c232c"/>
+  <rect x="250" y="124" width="4" height="6" rx="3" fill="#ffc01e"/>
+  <text x="250" y="154" fill="#e6edf3" font-size="14" font-weight="600">Hard</text>
+  <text x="520" y="154" fill="#8b97a5" font-size="13" text-anchor="end">0 / 999</text>
+  <rect x="250" y="162" width="270" height="6" rx="3" fill="#1c232c"/>
+  <rect x="250" y="162" width="0" height="6" rx="3" fill="#ef4743"/>
+  <text x="570" y="70" fill="#8b97a5" font-size="13">Submissions</text>
+  <text x="790" y="70" fill="#e6edf3" font-size="13" font-weight="600" text-anchor="end">29</text>
+  <text x="570" y="92" fill="#8b97a5" font-size="13">Acceptance</text>
+  <text x="790" y="92" fill="#e6edf3" font-size="13" font-weight="600" text-anchor="end">79.3%</text>
+  <text x="570" y="114" fill="#8b97a5" font-size="13">Ranking</text>
+  <text x="790" y="114" fill="#e6edf3" font-size="13" font-weight="600" text-anchor="end">#4,564,653</text>
+  <text x="570" y="136" fill="#8b97a5" font-size="13">Contest rating</text>
+  <text x="790" y="136" fill="#e6edf3" font-size="13" font-weight="600" text-anchor="end">Unavailable</text>
+  <text x="570" y="158" fill="#8b97a5" font-size="13">Current streak</text>
+  <text x="790" y="158" fill="#e6edf3" font-size="13" font-weight="600" text-anchor="end">4 d</text>
+  <text x="570" y="180" fill="#8b97a5" font-size="13">Max streak</text>
+  <text x="790" y="180" fill="#e6edf3" font-size="13" font-weight="600" text-anchor="end">4 d</text>
+  <text x="30" y="190" fill="#8b97a5" font-size="11">Updated 2026-12-10 (UTC)</text>
+</svg>

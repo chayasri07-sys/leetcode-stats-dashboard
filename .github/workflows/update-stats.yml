@@ -1,0 +1,41 @@
+name: Update LeetCode stats
+
+on:
+  schedule:
+    - cron: '17 */6 * * *' # every 6 hours (UTC)
+  workflow_dispatch: # lets you run it manually from the Actions tab
+
+permissions:
+  contents: write # needed so the workflow can commit the refreshed files
+
+concurrency:
+  group: update-stats
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - run: npm ci
+
+      - name: Fetch LeetCode data and regenerate files
+        run: npm run update-stats
+
+      - name: Commit changes (only if something changed)
+        run: |
+          git config user.name "leetcode-stats-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add public/stats.json assets README.md
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore: update LeetCode stats"
+            git push
+          fi
