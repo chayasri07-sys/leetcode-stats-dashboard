@@ -9,14 +9,14 @@ Built with React, Vite and TypeScript. Everything shown comes from LeetCode; if 
 <!-- LEETCODE-STATS:START -->
 | Metric | Value |
 | --- | --- |
-| Solved | **21** (Easy 12 · Medium 9 · Hard 0) |
-| Submissions | 29 |
-| Acceptance rate | 79.3% |
+| Solved | **27** (Easy 18 · Medium 9 · Hard 0) |
+| Submissions | 39 |
+| Acceptance rate | 82.1% |
 | Ranking | #4,564,653 |
 | Contest rating | Unavailable |
-| Current / max streak | 4 days / 4 days |
+| Current / max streak | 5 days / 5 days |
 
-_Last updated: 2026-12-10 12:29 UTC_
+_Last updated: 2026-12-11 09:14 UTC_
 <!-- LEETCODE-STATS:END -->
 
 ![LeetCode stats](assets/leetcode-card.svg)
