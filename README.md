@@ -12,11 +12,11 @@ Built with React, Vite and TypeScript. Everything shown comes from LeetCode; if 
 | Solved | **53** (Easy 31 · Medium 22 · Hard 0) |
 | Submissions | 72 |
 | Acceptance rate | 90.3% |
-| Ranking | #2,745,463 |
+| Ranking | #2,746,395 |
 | Contest rating | Unavailable |
 | Current / max streak | 6 days / 6 days |
 
-_Last updated: 2026-12-20 04:58 UTC_
+_Last updated: 2026-12-20 12:14 UTC_
 <!-- LEETCODE-STATS:END -->
 
 ![LeetCode stats](assets/leetcode-card.svg)
