@@ -10,13 +10,13 @@ Built with React, Vite and TypeScript. Everything shown comes from LeetCode; if 
 | Metric | Value |
 | --- | --- |
 | Solved | **56** (Easy 34 · Medium 22 · Hard 0) |
-| Submissions | 80 |
-| Acceptance rate | 88.8% |
+| Submissions | 81 |
+| Acceptance rate | 88.9% |
 | Ranking | #2,655,423 |
 | Contest rating | Unavailable |
-| Current / max streak | 11 days / 11 days |
+| Current / max streak | 12 days / 12 days |
 
-_Last updated: 2026-12-25 13:44 UTC_
+_Last updated: 2026-12-25 22:53 UTC_
 <!-- LEETCODE-STATS:END -->
 
 ![LeetCode stats](assets/leetcode-card.svg)
