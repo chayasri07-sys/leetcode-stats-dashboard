@@ -14,9 +14,9 @@ Built with React, Vite and TypeScript. Everything shown comes from LeetCode; if 
 | Acceptance rate | 89.5% |
 | Ranking | #2,628,956 |
 | Contest rating | Unavailable |
-| Current / max streak | 15 days / 15 days |
+| Current / max streak | 0 days / 15 days |
 
-_Last updated: 2026-12-29 19:56 UTC_
+_Last updated: 2026-12-30 06:23 UTC_
 <!-- LEETCODE-STATS:END -->
 
 ![LeetCode stats](assets/leetcode-card.svg)
